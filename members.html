@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Members | LibraNest</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F4A3C'/%3E%3Cpath d='M9 22.5A2.5 2.5 0 0 1 11.5 20H23V8H11.5A2.5 2.5 0 0 0 9 10.5z' fill='none' stroke='%23B8892B' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M9 22.5A2.5 2.5 0 0 0 11.5 25H23v-5' fill='none' stroke='%23B8892B' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="members">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+<symbol id="i-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5M21 12H9"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></symbol></svg>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand light"><svg class="ic"><use href="#i-book"/></svg> UOELibraNest</div>
+    <nav>
+      <a class="nav" href="dashboard.html"><svg class="ic"><use href="#i-grid"/></svg><span>Dashboard</span></a>
+<a class="nav" href="catalogue.html"><svg class="ic"><use href="#i-book"/></svg><span>Catalogue</span></a>
+<a class="nav on" href="members.html" aria-current="page"><svg class="ic"><use href="#i-users"/></svg><span>Members</span></a>
+<a class="nav" href="issue.html"><svg class="ic"><use href="#i-swap"/></svg><span>Issue &amp; Return</span></a>
+<a class="nav" href="overdue.html"><svg class="ic"><use href="#i-alert"/></svg><span>Overdue &amp; Fines</span></a>
+<a class="nav" href="reports.html"><svg class="ic"><use href="#i-chart"/></svg><span>Reports</span></a>
+    </nav>
+    <a class="nav out" href="index.html"><svg class="ic"><use href="#i-out"/></svg><span>Sign out</span></a>
+  </aside>
+  <main>
+    <header class="topbar">
+      <form class="search" action="catalogue.html" role="search">
+        <svg class="ic"><use href="#i-search"/></svg>
+        <input id="search" name="q" placeholder="Search books or authors" aria-label="Search books" autocomplete="off">
+      </form>
+      <div class="who"><div><b>Grace Njeri</b><small>Librarian</small></div><span class="avatar">G</span></div>
+    </header>
+    <section>
+      <div class="pagehead"><h2 class="title">Members</h2><div class="acts"><input id="tsearch" placeholder="Filter members" aria-label="Filter members"><button class="btn primary staff" data-act="add-member">+ Register member</button></div></div>
+      <div class="panel"><div class="tablewrap"><table><thead><tr><th>Member</th><th>ID</th><th>Faculty</th><th>Status</th><th>Books out</th><th><span class="staff">Actions</span></th></tr></thead><tbody id="mBody"></tbody></table></div></div>
+      <dialog class="sheet wide" id="memberDlg"><form id="memberForm"><h3 id="memberHead">Register member</h3><input type="hidden" name="mid2">
+        <div class="formgrid"><label>Full name<input name="name" required></label><label>Student ID<input name="sid" placeholder="Auto-generated if empty"></label>
+        <label>Faculty<select name="faculty"><option>Computing</option><option>Engineering</option><option>Science</option><option>Fiction</option><option>History</option></select></label><label>Status<select name="mstatus"><option>Active</option><option>Suspended</option></select></label></div>
+        <div class="acts"><button class="btn primary" type="submit">Save</button><button class="btn ghost" type="button" data-close>Cancel</button></div></form></dialog>
+    </section>
+  </main>
+</div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
